@@ -1,0 +1,1 @@
+Sistema de gerenciamento de regime domiciliar para instituições de ensino, desenvolvido para organizar solicitações, acompanhar atividades escolares e facilitar a comunicação entre alunos e instituições.
